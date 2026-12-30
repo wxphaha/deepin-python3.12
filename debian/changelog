@@ -1,3 +1,9 @@
+python3.12 (3.12.13-0deepin4) unstable; urgency=medium
+
+  * Remove the bundled expat sources; use the system expat.
+
+ -- xinpeng.wang <wangxinpeng@uniontech.com>  Tue, 15 Dec 2026 20:59:42 +0800
+
 python3.12 (3.12.13-0deepin3) unstable; urgency=medium
 
   * fix(build): stop building with PGO, it is not bit-reproducible
